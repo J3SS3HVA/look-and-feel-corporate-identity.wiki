@@ -1,1 +1,1 @@
-Welcome to the look-and-feel-corporate-identity wiki!
+Hier vind je informatie over onze website waarbij wij werken met een huis stijl
